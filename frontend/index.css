@@ -1,3 +1,14 @@
-h1 {
-    color: red;
+body{
+    background: burlywood;
+}
+acard{
+    border-radius: 100px;
+    border-style: solid;
+    width: 350px;
+    text-align: center;
+    overflow: hidden;
+    border-color: beige;
+}
+acard img{
+    width: 100%;
 }
