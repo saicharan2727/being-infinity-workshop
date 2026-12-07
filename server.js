@@ -20,6 +20,7 @@ const users = [
 ]
 
 app.get("/api/users",function(req,res){
+    
 res.status(200).json(users);
 });
 app.listen(port,function(){
