@@ -1,12 +1,12 @@
 const users = [
     {
         "name": "John Doe",
-        "image": "john.png",
+        "image": "611f40b384fe12b4aa6d6b925a3bc345.jpg",
         "gender": "Male",
     },
     {
         "name": "Jane Doe",
-        "image": "jane.png",
+        "image": "440991250feffd793e951b1b656ef334.jpg",
         "gender": "Female",
     }
 ]
@@ -48,3 +48,4 @@ function randomUser() {
 
         });
 }
+
